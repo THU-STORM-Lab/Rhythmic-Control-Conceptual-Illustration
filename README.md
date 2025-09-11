@@ -7,7 +7,7 @@ The illustration is based on the following two-part paper:
 
 > Chen, X., Li, M., Lin, X., Yin, Y., & He, F. (2021). **Rhythmic Control of Automated Traffic-Part I: Concept and Properties at Isolated Intersections**. *Transportation Science*, 55(5), 969-987. [https://doi.org/10.1287/trsc.2021.1060](https://doi.org/10.1287/trsc.2021.1060)
 
-> Lin, X., Li, M., Shen, Z. J. M., Yin, Y., & He, F. (2021). **Rhythmic control of automated traffic—Part II: Grid network rhythm and online routing**. Transportation Science, 55(5), 988-1009. [https://doi.org/10.1287/trsc.2021.1061](https://doi.org/10.1287/trsc.2021.1061)
+> Lin, X., Li, M., Shen, Z. J. M., Yin, Y., & He, F. (2021). **Rhythmic control of automated traffic—Part II: Grid network rhythm and online routing**. *Transportation Science*, 55(5), 988-1009. [https://doi.org/10.1287/trsc.2021.1061](https://doi.org/10.1287/trsc.2021.1061)
 
 ## Animated Figures
 ### Virtual Container
